@@ -109,9 +109,4 @@ Frontend runs on `http://localhost:5173` (Vite proxies `/api` and `/uploads` to 
 - **Module 9 – Event Management Dashboard**: Per-event stats, category breakdown, participant search (name/email/phone/Reg ID), filter by ticket category and date, full participant details modal, CSV export, and event actions.
 - **Module 11 – UI/UX**: Responsive Tailwind UI, loading/error/empty states, client & server validation.
 
-## Features Skipped (Optional Bonus)
-- Admin panel (Module 10), QR code ticket PDFs, drag-and-drop section reordering (up/down buttons used instead), registrations-over-time chart, and file-upload form fields.
 
-## Assumptions
-- If SMTP environment variables (`SMTP_USER`, `SMTP_PASS`) are not set, confirmation emails are logged to the backend console instead of failing registration.
-- Uploaded images are stored locally in `backend/uploads/` and served via `/uploads`.
